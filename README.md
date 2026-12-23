@@ -21,7 +21,6 @@ Estoy terminando el **Máster de FP en Inteligencia Artificial y Big Data**.
 | [**Nexus**](https://github.com/juanmazh/nexus) | Mi suite personal de tareas, avisos por Telegram y notas, en uso diario como app instalable. [Demo sin cuenta](https://nexus-demo.juanmazh-dev.workers.dev) · [cómo está hecha](https://juanmazh.dev/nexus/) | React, TypeScript, Hono, D1 y Drizzle en Cloudflare Workers |
 | [**AmigosJaén**](https://github.com/juanmazh/amigosjaen) | Red social para hacer planes en Jaén: eventos con mapa, foro y chat en tiempo real. Mi proyecto final de DAW. [Pruébala](https://amigosjaen.netlify.app) · [cómo está hecha](https://juanmazh.dev/amigosjaen/) | React, Express, Sequelize, PostgreSQL y Socket.io |
 | [**juanmazh.dev**](https://github.com/juanmazh/juanmazh.dev) | Mi web: portada, una página por proyecto y portfolio. | Astro y TypeScript en Cloudflare |
-| [**Todo App**](https://github.com/juanmazh/todo-app) | Gestor de tareas en el que cada usuario solo puede leer sus datos. | React, TypeScript y Supabase (PostgreSQL con RLS) |
 
 Experiencia, formación y el resto de proyectos en [juanmazh.dev/portfolio](https://juanmazh.dev/portfolio/).
 
